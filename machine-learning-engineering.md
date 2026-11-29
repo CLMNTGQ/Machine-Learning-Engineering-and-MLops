@@ -23,13 +23,8 @@ An **ML engineer** connects model development to dependable operation. The role 
 
 ### Vocabulary for the Course
 
-> **Key Takeaway:** MLOps operates ML lifecycles, ModelOps governs models across technologies, and this course uses AIOps as equivalent to ModelOps only where the competency framework does.
-
-- **MLOps** is the discipline of versioning, testing, releasing, observing, and improving systems whose behavior depends on code, data, and learned parameters.
-- **ModelOps** is the broader operational governance of models from development through approval, deployment, monitoring, and retirement, including models that are not necessarily machine learned.
-- **AIOps**, in this course, is used equivalently to ModelOps where the competency framework uses that wording. In wider industry usage, AIOps often means applying AI to IT operations, such as event correlation or incident detection; always check the local definition.
-
-These terms describe responsibilities and practices, not a mandatory organization chart or a single product.
+- **Machine learning (ML)** uses examples to train a model. For instance, a model can learn from past sensor readings and maintenance records to estimate whether a machine needs attention.
+- **Machine learning operations (MLOps)** covers the practices a team uses to version, test, deploy, and monitor an ML system. For the maintenance team, this includes tracking which data trained the deployed model and checking how its predictions hold up as equipment changes.
 
 ### Roadmap and Learning Rhythm
 
@@ -5998,7 +5993,6 @@ A complete group project connects a bounded use and ODD to versioned data, repro
 | Term | Plain definition | Useful counterexample or caution | First chapter |
 |---|---|---|---:|
 | ADR (Architecture Decision Record) | Versioned record of a consequential decision's context, alternatives, choice, and consequences. | “Use tool X because it scales” is not an ADR. | 1 |
-| AIOps | In this course, the competency-framework synonym for ModelOps. | Wider industry usage often means applying AI to IT operations; check local usage. | 0 |
 | Alias | Movable registry name resolving to an immutable model version. | `champion` can move and is not historical identity. | 3 |
 | API boundary | Server-controlled point for identity, authorization, and input contracts. | Client validation alone is bypassable. | 6 |
 | Artifact | Retained output such as a model, report, manifest, or image. | Existence does not establish provenance or trust. | 3 |
@@ -6059,7 +6053,6 @@ A complete group project connects a bounded use and ODD to versioned data, repro
 | MLOps | Versioning, testing, releasing, observing, and improving ML systems. | It is a discipline, not a product or automatic retraining loop. | 0 |
 | Model card | Structured summary of model identity, use, evidence, operation, limits, and ownership. | It does not replace executable evidence. | 12 |
 | Model registry / registered model / model version | Governed lifecycle record / stable logical name / immutable numbered artifact identity. | Registration does not validate or approve a model. | 3 |
-| ModelOps | Governance of models across development, approval, deployment, monitoring, and retirement. | It is broader than ML and not always industry AIOps. | 0 |
 | Monitoring / observability | Repeated known-condition checks / ability to investigate behavior from connected evidence. | Observability is not a product installation. | 8 |
 | OCI image | Package conforming to Open Container Initiative conventions. | A movable tag is not immutable identity. | 0 |
 | ODD (Operational Design Domain) | Measurable conditions in which the system is intended and evidenced to operate. | It is not training-data minima and maxima. | 1 |
