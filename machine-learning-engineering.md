@@ -24,6 +24,7 @@ An **ML engineer** connects model development to dependable operation. The role 
 ### Vocabulary for the Course
 
 - **Machine learning (ML)** uses examples to train a model. For instance, a model can learn from past sensor readings and maintenance records to estimate whether a machine needs attention.
+- An **ML system** combines a model, software, and data pipelines to turn inputs into predictions that people or applications can use. In the maintenance example, it checks incoming sensor readings, runs the model, and alerts a technician when a machine may need attention.
 - **Machine learning operations (MLOps)** covers the practices a team uses to version, test, deploy, and monitor an ML system. For the maintenance team, this includes tracking which data trained the deployed model and checking how its predictions hold up as equipment changes.
 
 ### Roadmap and Learning Rhythm
