@@ -1,19 +1,17 @@
 ---
-import { Image } from 'astro:assets';
 import Default from '@astrojs/starlight/components/PageTitle.astro';
-import banner from '../../images/banners/mlops.webp';
 
 const { slug } = Astro.locals.starlightRoute;
 ---
 
 <Default />
 {slug === 'course' && (
-  <Image
+  <img
     class="course-banner"
-    src={banner}
+    src={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/images/banners/mlops.gif`}
     alt="A waterfront production line with optical inspection and diagnostics stations."
-    widths={[480, 900, 1400, banner.width]}
-    sizes="(max-width: 50rem) 100vw, 58rem"
+    width="2800"
+    height="934"
     loading="eager"
     fetchpriority="high"
   />
